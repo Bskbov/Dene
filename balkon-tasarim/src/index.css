@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  border: none;
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  background: #16213e;
+  border-right: 1px solid #0f3460;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.sidebar-header {
+  padding: 16px;
+  background: #0f3460;
+  font-size: 18px;
+  font-weight: bold;
+  color: #e94560;
+  text-align: center;
+  border-bottom: 1px solid #e94560;
+}
+
+.sidebar-section {
+  padding: 12px;
+  border-bottom: 1px solid #0f3460;
+}
+
+.sidebar-section h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.furniture-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.furniture-btn {
+  background: #0f3460;
+  border: 1px solid #1a4a80;
+  border-radius: 8px;
+  padding: 10px 6px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+  color: #ddd;
+  font-size: 11px;
+}
+
+.furniture-btn:hover {
+  background: #e94560;
+  border-color: #e94560;
+  color: white;
+  transform: scale(1.05);
+}
+
+.furniture-btn .icon {
+  font-size: 22px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.selected-panel {
+  padding: 12px;
+  border-bottom: 1px solid #0f3460;
+}
+
+.selected-panel h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.control-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.control-row label {
+  width: 70px;
+  color: #aaa;
+}
+
+.control-row input[type="range"] {
+  flex: 1;
+  accent-color: #e94560;
+}
+
+.control-row span {
+  width: 30px;
+  text-align: right;
+  font-size: 11px;
+  color: #888;
+}
+
+.delete-btn {
+  width: 100%;
+  padding: 8px;
+  background: #c0392b;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+  margin-top: 4px;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background: #e74c3c;
+}
+
+.balkon-ayar input[type="range"] {
+  width: 100%;
+  accent-color: #e94560;
+  margin: 4px 0;
+}
+
+.balkon-ayar .row-label {
+  font-size: 11px;
+  color: #aaa;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.canvas-area {
+  flex: 1;
+  position: relative;
+  background: #0a0a1a;
+}
+
+.canvas-area canvas {
+  display: block;
+}
+
+.toolbar {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  background: rgba(22, 33, 62, 0.9);
+  padding: 8px 16px;
+  border-radius: 12px;
+  border: 1px solid #0f3460;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+.toolbar button {
+  background: #0f3460;
+  border: 1px solid #1a4a80;
+  border-radius: 6px;
+  padding: 6px 14px;
+  color: #ddd;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.toolbar button:hover {
+  background: #e94560;
+  color: white;
+  border-color: #e94560;
+}
+
+.toolbar button.active {
+  background: #e94560;
+  color: white;
+  border-color: #e94560;
+}
+
+.info-text {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  color: #555;
+  background: rgba(22, 33, 62, 0.7);
+  padding: 6px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
